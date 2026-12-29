@@ -4,7 +4,7 @@
 
 I write **C++** and **embedded firmware**. I love reverse engineering and reading assembly. Lately, I've been digging into how Linux keeps time inside a virtual machine.
 
-I'm an Electrical and Computer Engineering graduate and a research assistant in Neurology at **Amrita Institute of Medical Sciences**. I design hardware and write ESP32 firmware to record biosignals. My current prototype reads samples from an ADS1299 over SPI and filters out 50 Hz mains interference.
+I'm an Electrical and Computer Engineering graduate and a research assistant in Neurology at **Amrita Institute of Medical Sciences**. I design hardware and write ESP32 firmware to record biosignals.
 
 ## What I've built
 
@@ -38,14 +38,7 @@ I'm an Electrical and Computer Engineering graduate and a research assistant in 
 ![GDB](https://img.shields.io/badge/GDB-574070?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1766C2?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## Open source
-
-- **[OpenAirInterface 5G](https://github.com/duranta-project/openairinterface5g/pull/1078)** — Fixed an integer overflow that distorted radio interference measurements. The fix was merged.
-- **[GeNN / PyGeNN](https://github.com/genn-team/genn/pull/791)** — Proposed a way to route C++ logs through Python's `logging` module without deadlocking CUDA worker threads.
-- **[NVIDIA Sionna](https://github.com/NVlabs/sionna/pull/1232)** — Proposed reducing the normalization step in a wireless equalizer from K² dot products to K during inference.
 
 ## Research
-
-I co-authored [Decentralized Smart Metering System Using Blockchain](https://doi.org/10.1109/i-PACT65952.2025.11308030), which won the **Best Paper Award at i-PACT 2025**.
 
 I'm open to collaborating on **open-source AI and embedded systems**, especially projects that use sensor data. [Let's connect](https://www.linkedin.com/in/saikishen-pv).
