@@ -1,12 +1,26 @@
-# 💫 About Me:
-💡 I’m currently working on AI and Embedded Systems<br>🤝 I’m looking to collaborate on opensource AI projects<br>🤓 I know reverse-engineering and love asm <br> https://portfolio-saiikishen.vercel.app/
+# Hey, I'm Saikishen P V 👋
 
+[Portfolio](https://portfolio-saiikishen.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/saikishen-pv) · [X](https://x.com/saiikishen) · [Instagram](https://instagram.com/saiikishen)
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/saiikishen) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/saiikishen) 
+I write **C++** and **embedded firmware**. I love reverse engineering and reading assembly. Sometimes I go a level deeper and build the processor that runs it.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) 
+I'm an Electrical and Computer Engineering graduate and a research assistant in Neurology at **Amrita Institute of Medical Sciences**. I design hardware and write ESP32 firmware to record biosignals. My current prototype reads samples from an ADS1299 over SPI and filters out 50 Hz mains interference.
 
+## What I've built
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it does |
+| --- | --- |
+| [RTLQ](https://github.com/Saiikishen/rtlq) | A C++20 tool that connects SystemVerilog designs and SPICE circuits so you can trace signals and simulate circuit responses. |
+| [RISC-V Zba core](https://github.com/Saiikishen/RISC-V-Zba-Processor) | A five-stage, 64-bit processor in SystemVerilog that combines a shift and an add in one instruction for faster address calculations. |
+| [STM32 OTA bootloader](https://github.com/Saiikishen/Dual-Bank_STM32-Bootloader) | Backs up firmware to external flash so an STM32 can recover if an update fails or power cuts out. |
+| [Adaptive SCADA telemetry](https://github.com/Saiikishen/SCADA-TELEMETRY-AND-ANALYTICS-ON-FPGA) | A Verilog simulation that compresses and packetizes sensor readings. I use MATLAB to generate test signals and inspect the packets. |
+
+## Open source
+
+- **[OpenAirInterface 5G](https://github.com/duranta-project/openairinterface5g/pull/1078)** — Fixed an integer overflow that distorted radio interference measurements. The fix was merged.
+- **[GeNN / PyGeNN](https://github.com/genn-team/genn/pull/791)** — Proposed a way to route C++ logs through Python's `logging` module without deadlocking CUDA worker threads.
+- **[NVIDIA Sionna](https://github.com/NVlabs/sionna/pull/1232)** — Proposed reducing the normalization step in a wireless equalizer from K² dot products to K during inference.
+
+## Research
+
+I'm open to collaborating on **open-source AI and embedded systems**, especially projects that use sensor data. [Let's connect](https://www.linkedin.com/in/saikishen-pv).
